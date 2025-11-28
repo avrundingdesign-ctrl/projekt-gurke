@@ -1,0 +1,13 @@
+- erstelle eine web-app die lokal ausgeführt werden kann
+- die seite heißt "Projekt Gurke"
+- grafische oberfläche
+- es soll ein Bild für eine Gurke mit zwei Tomaten genrieren mit verschiedenen Konfigurationsmöglichkeiten (wie ein Charakter-Editor in einem Spiel)
+- es soll mit dem gleichen default Gurke/Tomaten-Bild gestartet werden
+- konfigurierbar sein sollen:
+    - größe
+    - länge
+    - dicke
+    - behaarung
+    - umfang
+    - adern
+    - sack-schwanz-verhältnis

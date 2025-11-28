@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt Gurke</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Projekt Gurke</h1>
+        
+        <div class="main-content">
+            <div class="canvas-container">
+                <canvas id="canvas" width="600" height="600"></canvas>
+            </div>
+            
+            <div class="controls">
+                <div class="control-group">
+                    <label>Größe: <span id="size-value">100</span>%</label>
+                    <input type="range" id="size" min="50" max="150" value="100">
+                </div>
+                
+                <div class="control-group">
+                    <label>Länge: <span id="length-value">100</span>%</label>
+                    <input type="range" id="length" min="50" max="200" value="100">
+                </div>
+                
+                <div class="control-group">
+                    <label>Dicke: <span id="thickness-value">100</span>%</label>
+                    <input type="range" id="thickness" min="50" max="150" value="100">
+                </div>
+                
+                <div class="control-group">
+                    <label>Behaarung: <span id="hair-value">50</span>%</label>
+                    <input type="range" id="hair" min="0" max="100" value="50">
+                </div>
+                
+                <div class="control-group">
+                    <label>Umfang: <span id="girth-value">100</span>%</label>
+                    <input type="range" id="girth" min="50" max="150" value="100">
+                </div>
+                
+                <div class="control-group">
+                    <label>Adern: <span id="veins-value">50</span>%</label>
+                    <input type="range" id="veins" min="0" max="100" value="50">
+                </div>
+                
+                <div class="control-group">
+                    <label>Sack-Schwanz-Verhältnis: <span id="ratio-value">50</span>%</label>
+                    <input type="range" id="ratio" min="0" max="100" value="50">
+                </div>
+                
+                <div class="control-group">
+                    <label>Spitze: <span id="tip-value">50</span>%</label>
+                    <input type="range" id="tip" min="0" max="100" value="50">
+                </div>
+                
+                <div class="control-group">
+                    <label>Krümmung: <span id="curve-value">0</span>%</label>
+                    <input type="range" id="curve" min="-100" max="100" value="0">
+                </div>
+                
+                <div class="control-group">
+                    <label>Gurke Farbe:</label>
+                    <input type="color" id="shaftColor" value="#558b2f">
+                </div>
+                
+                <div class="control-group">
+                    <label>Spitze Farbe:</label>
+                    <input type="color" id="tipColor" value="#7cb342">
+                </div>
+                
+                <div class="control-group">
+                    <label>Tomaten Farbe:</label>
+                    <input type="color" id="ballColor" value="#d32f2f">
+                </div>
+                
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="rotate3d"> 3D Rotation
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
